@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - Jimmy Ricce</title>
+
+  <!-- Fuente Poppins desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Enlace al archivo de estilos externo -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>Jimmy Ricce</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>¡Hola! Soy Jimmy</h2>
+    <p>Soy un estudiante de la carrera de ingeniería de sistemas apasionado a la tecnología</p>
+  </section>
+
+  <section id="sobre-mi" class="mostrar">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img\foto.png" alt="Foto de Jimmy Ricce" class="foto-perfil" />
+      <div class="descripcion">
+        <p>¡Hola! Soy <strong>Jimmy</strong>, estudiante que cursa el tercer ciclo de Ingeniería de Sistemas con interés en la seguridad informatica.</p>
+        <p>Estoy aprendiendo y fortaleciendo mis conocimientos en desarrollo web, aplicaciones móviles e inteligencia artificial.</p>
+      </div>
+    </div>
+  </section>
+  
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="proyecto">
+      <img src="img/Videojuego.png" alt="Captura del Videojuego Asteroid" />
+      <h3>Videojuego Asteroid</h3>
+      <p>Elaborado con Unity</p>
+      <a href="https://simmer.io/@Hans_23/asteroid-assault" target="_blank">Probar Videojuego</a>
+    </div>
+
+  </section>
+  
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>HTML5</li>
+      <li>CSS3</li>
+
+      <li>Git y GitHub</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jimmy Ricce. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Enlace al archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
